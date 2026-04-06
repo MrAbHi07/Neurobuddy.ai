@@ -1,0 +1,14 @@
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\analytics\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\assessment\reading\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\dashboard\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\games\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\games\memory\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\games\pattern\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\games\reaction\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\learning-path\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\progress\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(protected)\tutor\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(public)\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(public)\login\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\(public)\register\page.tsx
+C:\Users\as187\Downloads\studio-8057975006\src\app\saas-demo\page.tsx

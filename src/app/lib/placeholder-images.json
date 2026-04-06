@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract educational background with soft shapes",
+      "imageUrl": "https://picsum.photos/seed/neurobuddy-hero/1200/800",
+      "imageHint": "educational background"
+    },
+    {
+      "id": "feature-games",
+      "description": "Child playing cognitive games",
+      "imageUrl": "https://picsum.photos/seed/neurobuddy-games/600/400",
+      "imageHint": "learning game"
+    },
+    {
+      "id": "feature-tutor",
+      "description": "Friendly AI interface for learning",
+      "imageUrl": "https://picsum.photos/seed/neurobuddy-tutor/600/400",
+      "imageHint": "ai robot"
+    }
+  ]
+}
